@@ -1,4 +1,4 @@
-# DDoS Detection using Machine Learning Algorithms
+# AI-Powered-Cyber-Defense (DDOS Protection)
 
 ## Overview
 A Distributed Denial of Service (DDoS) attack is a malicious attempt to make an online service unavailable to users, typically by temporarily interrupting or suspending the services of its hosting server. DoS and DDoS attacks pose major threats to any legitimate clients using network services. This project focuses on detecting various DDoS attacks using machine learning methods and evaluating their performance. The developed DDoS detectors could be utilized for future reference.
